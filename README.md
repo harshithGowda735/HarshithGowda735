@@ -28,17 +28,14 @@ Building across software, AI, and emerging technologies.
   <img src="https://skillicons.dev/icons?i=nodejs,express,fastapi" />
 </p>
 
-**Databases & Cloud**
+**Cloud & DevOps**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,firebase,supabase" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=aws,gcp,kubernetes,docker,linux](https://skillicons.dev/icons?i=aws,gcp,kubernetes,docker,linux)" /> \</p>
 
 **Tools & Platforms**
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,postman,vscode" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,antigravity](https://skillicons.dev/icons?i=git,github,postman,vscode,antigravity)" /> \</p>
+
 
 ---
 
