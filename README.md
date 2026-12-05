@@ -37,7 +37,7 @@ Building across software, AI, and emerging technologies.
 **Cloud & DevOps**
 
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,,aws,gcp" />
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,linux,aws,gcp" />
 </p>
 
 **Tools & Platforms**
